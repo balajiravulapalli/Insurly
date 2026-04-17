@@ -1,0 +1,3 @@
+@echo off
+echo Starting Insurly Stack...
+docker-compose up --build
