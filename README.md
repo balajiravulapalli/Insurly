@@ -1,51 +1,125 @@
-# Insurly 🛡️
-**Parametric Income Protection Platform for Gig Workers**
+# 🚀 Insurly – AI-Powered Insurance Platform
 
-Insurly is an automated, AI-powered parametric insurance platform specifically designed for food delivery and gig workers. It provides weekly income replacement when extreme weather, civic disruptions, or severe air quality events make it unsafe or impossible to work.
+> Simplifying insurance decisions using **Machine Learning + Full-Stack Architecture**
 
-## ✨ Features
+---
 
-- **Premium Glassmorphic UI**: A sleek, modern interface with vibrant dark mode styling, custom micro-animations, and dynamic visual interactions.
-- **Dynamic Premium Calculator**: Live integration allowing workers to see exactly how their specific zone risk and earnings adjust their weekly insurance premium.
-- **Automated Claim Simulation**: Features an AI Validator sequence that checks and validates geo-location data for instant claim approval.
-- **Dedicated Admin Portal**: A secure, high-level control center designed for Insurers to monitor total liabilities, active policies, and flag fraudulent geo-spoofing attempts.
+## 📌 Overview
+
+**Insurly** is a modern full-stack insurance platform that helps users choose the best policies using **AI-driven recommendations**.
+
+It combines:
+
+* ⚡ Fast frontend experience
+* 🔗 Scalable backend APIs
+* 🧠 Intelligent ML predictions
+
+---
+
+## ✨ Key Features
+
+* 🔍 **Personalized Recommendations** using ML
+* 📊 **Risk Analysis Engine**
+* 👤 **User Authentication & Dashboard**
+* 📄 **Claims & Policy Management**
+* ⚡ **Real-time Data Processing**
+
+---
+
+## 🧠 ML Model Insight
+
+The recommendation engine is based on:
+
+[
+Prediction = f(User\ Data,\ Risk\ Factors,\ Historical\ Data)
+]
+
+---
+
+## 🏗️ Architecture
+
+```text
+Frontend (React)
+       ↓
+Backend (Node.js / APIs)
+       ↓
+ML Service (Flask)
+       ↓
+Database (SQL)
+```
+
+---
+
+## 🛠️ Tech Stack
+
+**Frontend:** React (Vite), HTML, CSS, JS
+**Backend:** Node.js, Express
+**ML Service:** Python, Flask
+**Database:** SQL
+**DevOps:** Docker
+
+---
 
 ## 🚀 Getting Started
 
-The platform runs as a complete microservices stack via Docker Compose.
+### 🔧 Prerequisites
 
-### Prerequisites
-Make sure you have [Docker](https://www.docker.com/) and Docker Compose installed on your system.
+* Node.js
+* Python
+* Docker (optional)
 
-### Running the Application
+---
 
-There is a provided batch script, or you can run docker-compose directly:
+### ▶️ Run Locally
 
 ```bash
-docker-compose up --build -d
+# Clone repo
+git clone https://github.com/balajiravulapalli/Insurly.git
+
+# Backend
+cd backend
+npm install
+npm start
+
+# Frontend
+cd ../frontend
+npm install
+npm run dev
+
+# ML Service
+cd ../ml-service
+pip install -r requirements.txt
+python app.py
 ```
-*(Or simply double-click `run.bat` on Windows)*
 
-### Available Environments
+---
 
-Once started, the services are bound to the following local ports:
+## ⚡ Challenges Faced
 
-- **Main Web App / Frontend**: [http://localhost:3000](http://localhost:3000)
-- **Node.js API Backend**: http://localhost:5000
-- **Python ML/Fraud Service**: http://localhost:8000
-- **PostgreSQL Database**: localhost:5432
+* Integrating ML model with backend APIs
+* Managing multi-service architecture
+* Debugging API communication
+* Handling real-world project structure
 
-## 🔐 Platform Access
+---
 
-By default, the platform uses a unified Login gateway:
+## 📚 Learnings
 
-- **Standard User Flow**: Enter any generic credentials (e.g., Username: `rahul`, Password: `password`) to access the main worker Dashboard, Onboarding, and Claims features.
-- **Admin Command Center**: To access the Insurer analytics and fraud-review dashboard, enter:
-  - **Username**: `admin`
-  - **Password**: `admin123`
+* Full-stack system design
+* API architecture & integration
+* ML deployment in real applications
+* Debugging complex systems
 
-## 🛠️ Technology Stack
-- **Frontend**: React.js + Vite (Custom Vanilla CSS Design System)
-- **Backend**: Node.js + Express
-- **Database**: PostgreSQL (Auto-seeded)
-- **ML Service**: Python
+---
+
+## 🔮 Future Improvements
+
+* 🌐 Cloud deployment
+* 📈 Better ML accuracy
+* 📱 Mobile responsiveness
+* 🔔 Real-time notifications
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
